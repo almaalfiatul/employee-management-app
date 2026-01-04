@@ -109,7 +109,6 @@ textarea:focus {
   margin-top: 24px;
 }
 
-/* Tombol Batal */
 .back-btn {
   padding: 10px 20px;
   background-color: #ffffff;
@@ -147,8 +146,6 @@ textarea:focus {
   color: #fff;
   cursor: not-allowed;
 }
-
-/* Responsive */
 
 @media screen and (max-width: 768px) {
   .form-row {

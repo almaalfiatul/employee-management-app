@@ -25,7 +25,6 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 16px;
-  gap: 12px;
 }
 
 
@@ -87,6 +86,10 @@
   outline: none;
   border-color: #3b82f6;
   box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+
+.new-client-cont {
+  width: 10%;
 }
 
 .new-client-btn {
@@ -304,13 +307,10 @@ p {
 }
 
 @media screen and (max-width: 768px) {
-
-  /* CONTAINER */
   .container {
     padding: 14px;
   }
 
-  /* HEADER */
   .header {
     flex-direction: column;
     align-items: stretch;
@@ -322,15 +322,17 @@ p {
     text-align: left;
   }
 
-  /* ACTION BAR */
   .actions {
     flex-direction: column;
     align-items: stretch;
-    gap: 10px;
   }
 
   .search-filter {
     max-width: 100%;
+  }
+
+  .search-filter input {
+    width: 90%;
   }
 
   .new-client-btn {
@@ -338,7 +340,6 @@ p {
     justify-content: center;
   }
 
-  /* SUMMARY */
   .summary-grid {
     grid-template-columns: 1fr;
     gap: 12px;
@@ -356,13 +357,12 @@ p {
     }
   }
 
-  /* TABLE */
   .table-wrapper {
     padding: 12px;
   }
 
   table {
-    min-width: 720px; /* tetap scroll horizontal */
+    min-width: 720px;
     font-size: 13px;
   }
 
@@ -371,13 +371,11 @@ p {
     white-space: nowrap;
   }
 
-  /* STATUS BADGE */
   .status {
     font-size: 11px;
     padding: 4px 10px;
   }
 
-  /* ACTION BUTTON */
   .action-btns {
     gap: 6px;
   }
@@ -391,7 +389,6 @@ p {
     height: 16px;
   }
 
-  /* PAGINATION */
   .pagination {
     flex-wrap: wrap;
     gap: 6px;
@@ -405,7 +402,6 @@ p {
     border-radius: 6px;
   }
 
-  /* PAGE SIZE SELECT */
   .pagination-controls {
     flex-wrap: wrap;
     gap: 6px;

@@ -13,11 +13,7 @@
   max-width: 380px;
   background: #ffffff;
   border-radius: 18px;
-
-  /* 🔥 space kanan kiri diperbesar */
   padding: 40px 36px;
-
-  /* 🔥 shadow lebih berani tapi tetap elegan */
   box-shadow:
     0 20px 40px rgba(0, 0, 0, 0.12),
     0 8px 16px rgba(0, 0, 0, 0.08);
